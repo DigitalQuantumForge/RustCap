@@ -1,0 +1,23 @@
+{
+  "name": "Tauri + React",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+  "features": {
+    "ghcr.io/devcontainers/features/rust:1": {},
+    "ghcr.io/devcontainers/features/node:1": {}
+  },
+  "apt": {
+    "packages": [
+      "build-essential", "curl", "wget", "file", "libxdo-dev",
+      "libssl-dev", "libwebkit2gtk-4.1-dev", "pkg-config", "libgtk-3-dev"
+    ]
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "tauri-apps.tauri-vscode",
+        "rust-lang.rust-analyzer",
+        "ms-vscode.live-server"
+      ]
+    }
+  }
+}

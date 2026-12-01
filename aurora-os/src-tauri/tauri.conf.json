@@ -1,0 +1,18 @@
+{
+  "productName": "Aurora OS",
+  "version": "2.5.0",
+  "identifier": "com.aurora.os",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:5173",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "title": "Aurora OS",
+    "width": 480,
+    "height": 480,
+    "resizable": false,
+    "decorations": false
+  }
+}
